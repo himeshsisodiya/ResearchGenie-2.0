@@ -1,96 +1,161 @@
-import Button from "./Button";
+import { useNavigate } from "react-router-dom";
 
 function Hero() {
+  const navigate = useNavigate();
+
+  const scrollToUpload = () => {
+    const section = document.getElementById("upload-section");
+
+    if (section) {
+      section.scrollIntoView({
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
     <section
-      className="hero"
       style={{
-        minHeight: "90vh",
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "center",
-        alignItems: "center",
-        textAlign: "center",
-        padding: "60px 10%",
+        padding: "80px 8%",
         background:
-          "linear-gradient(135deg,#2563eb 0%, #1e40af 50%, #0f172a 100%)",
-        color: "white",
+          "linear-gradient(135deg, #eef6ff 0%, #ffffff 50%, #eef6ff 100%)",
       }}
     >
-      <h1
-        style={{
-          fontSize: "65px",
-          fontWeight: "700",
-          marginBottom: "20px",
-        }}
-      >
-        🚀 ResearchGenie
-      </h1>
-
-      <h2
-        style={{
-          fontSize: "30px",
-          fontWeight: "500",
-          marginBottom: "25px",
-        }}
-      >
-        AI Powered Research Assistant
-      </h2>
-
-      <p
-        style={{
-          maxWidth: "900px",
-          fontSize: "20px",
-          lineHeight: "1.8",
-          marginBottom: "45px",
-        }}
-      >
-        Upload research papers, generate AI summaries, create literature
-        reviews, identify research gaps, compare papers, generate citations,
-        create presentations, and chat with your research paper—all in one
-        intelligent platform.
-      </p>
-
       <div
         style={{
           display: "flex",
-          gap: "20px",
-          flexWrap: "wrap",
-          justifyContent: "center",
-        }}
-      >
-        <Button text="🚀 Get Started" />
-
-        <Button text="📄 Explore Features" />
-      </div>
-
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "center",
+          justifyContent: "space-between",
+          alignItems: "center",
           gap: "60px",
           flexWrap: "wrap",
-          marginTop: "70px",
         }}
       >
-        <div>
-          <h2 style={{ fontSize: "38px" }}>10+</h2>
-          <p>AI Features</p>
+        {/* Left Side */}
+        <div
+          style={{
+            flex: 1,
+            minWidth: "320px",
+          }}
+        >
+          <h1
+            style={{
+              fontSize: "54px",
+              color: "#0f172a",
+              lineHeight: "1.2",
+              marginBottom: "20px",
+            }}
+          >
+            AI-Powered
+            <br />
+            Research Assistant
+          </h1>
+
+          <p
+            style={{
+              fontSize: "19px",
+              color: "#555",
+              lineHeight: "1.8",
+              marginBottom: "35px",
+            }}
+          >
+            Upload research papers and instantly generate
+            summaries, literature reviews, research gaps,
+            citations, presentations, study notes and chat
+            with your papers using Artificial Intelligence.
+          </p>
+
+          <div
+            style={{
+              display: "flex",
+              gap: "20px",
+              flexWrap: "wrap",
+            }}
+          >
+            <button
+              onClick={scrollToUpload}
+              style={{
+                background: "#2563eb",
+                color: "white",
+                border: "none",
+                padding: "15px 28px",
+                borderRadius: "10px",
+                fontSize: "17px",
+                cursor: "pointer",
+                fontWeight: "600",
+              }}
+            >
+              Upload Research Paper
+            </button>
+
+            <button
+              onClick={() => navigate("/register")}
+              style={{
+                background: "white",
+                color: "#2563eb",
+                border: "2px solid #2563eb",
+                padding: "15px 28px",
+                borderRadius: "10px",
+                fontSize: "17px",
+                cursor: "pointer",
+                fontWeight: "600",
+              }}
+            >
+              Get Started
+            </button>
+          </div>
+
+          <div
+            style={{
+              marginTop: "40px",
+              display: "flex",
+              gap: "25px",
+              flexWrap: "wrap",
+              color: "#475569",
+            }}
+          >
+            <span>📄 PDF Analysis</span>
+            <span>🤖 AI Summary</span>
+            <span>📊 PPT Generator</span>
+            <span>💬 Chat with Paper</span>
+          </div>
         </div>
 
-        <div>
-          <h2 style={{ fontSize: "38px" }}>8+</h2>
-          <p>Citation Formats</p>
-        </div>
+        {/* Right Side */}
+        <div
+          style={{
+            flex: 1,
+            minWidth: "320px",
+          }}
+        >
+          <div
+            style={{
+              background: "white",
+              borderRadius: "20px",
+              padding: "30px",
+              boxShadow: "0 10px 35px rgba(0,0,0,0.12)",
+            }}
+          >
+            <h3
+              style={{
+                color: "#2563eb",
+                marginBottom: "20px",
+              }}
+            >
+              🚀 ResearchGenie Features
+            </h3>
 
-        <div>
-          <h2 style={{ fontSize: "38px" }}>2</h2>
-          <p>Paper Comparison</p>
-        </div>
-
-        <div>
-          <h2 style={{ fontSize: "38px" }}>100%</h2>
-          <p>AI Powered</p>
+            <div style={{ lineHeight: "2.2", color: "#333" }}>
+              <p>✅ AI Summary Generator</p>
+              <p>✅ Literature Review</p>
+              <p>✅ Citation Generator</p>
+              <p>✅ Research Gap Detection</p>
+              <p>✅ Study Notes</p>
+              <p>✅ Chat with Research Paper</p>
+              <p>✅ Compare Two Papers</p>
+              <p>✅ PowerPoint Generator</p>
+              <p>✅ Paper Information Extraction</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>

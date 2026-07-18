@@ -1,9 +1,10 @@
 require("dotenv").config();
+const connectDB = require("./config/db");
 
 // ==========================================
 // Debug Environment Variables
 // ==========================================
-
+console.log("Mongo URI =", process.env.MONGO_URI);
 console.log("\n======================================");
 console.log("🔍 Environment Check");
 console.log(
@@ -30,6 +31,7 @@ const uploadRoutes = require("./routes/uploadRoutes");
 const aiRoutes = require("./routes/aiRoutes");
 const pptRoutes = require("./routes/pptRoutes");
 const pdfRoutes = require("./routes/pdfRoutes");
+const authRoutes = require("./routes/authRoutes");
 
 const app = express();
 
@@ -106,6 +108,7 @@ app.use("/upload", uploadRoutes);
 app.use("/ai", aiRoutes);
 app.use("/ppt", pptRoutes);
 app.use("/pdf", pdfRoutes);
+app.use("/auth", authRoutes);
 
 // ==========================================
 // 404 Handler
@@ -133,6 +136,7 @@ app.use((err, req, res, next) => {
   });
 });
 
+connectDB();
 // ==========================================
 // Start Server
 // ==========================================

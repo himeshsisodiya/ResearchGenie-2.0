@@ -11,11 +11,14 @@ function Home() {
 
       <Hero />
 
-      <Features />
+      <div id="features">
+    <Features />
+</div>
 
       <Statistics />
 
       <section
+  id="upload-section"
         style={{
           padding: "70px 8%",
           background: "#f5f8fc",
