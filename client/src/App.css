@@ -1,0 +1,1187 @@
+/* =====================================================
+   ResearchGenie Global Styles
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#f5f8fc;
+
+    color:#222;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+button{
+
+    font-family:inherit;
+
+}
+
+/* =====================================================
+   Navbar
+===================================================== */
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:white;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+
+}
+
+.nav-btn{
+
+    padding:10px 20px;
+
+    border:1px solid #2563eb;
+
+    background:white;
+
+    color:#2563eb;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.nav-btn:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.signup-btn{
+
+    padding:10px 22px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.signup-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* =====================================================
+   Buttons
+===================================================== */
+
+.primary-btn{
+
+    padding:15px 35px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.primary-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+
+}
+/* =====================================================
+   Hero Section
+===================================================== */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:80px 10%;
+
+    background:linear-gradient(135deg,#2563eb 0%,#1e40af 50%,#0f172a 100%);
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:68px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.hero h2{
+
+    font-size:30px;
+
+    font-weight:500;
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    max-width:900px;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/* =====================================================
+   Features
+===================================================== */
+
+.features{
+
+    padding:90px 8%;
+
+    background:#ffffff;
+
+    text-align:center;
+
+}
+
+.features h2{
+
+    font-size:42px;
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+
+}
+
+.feature-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+/* =====================================================
+   Feature Card
+===================================================== */
+
+.feature-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 40px rgba(37,99,235,.18);
+
+}
+
+.feature-card h2{
+
+    font-size:50px;
+
+    margin-bottom:18px;
+
+}
+
+.feature-card h3{
+
+    color:#2563eb;
+
+    font-size:22px;
+
+    margin-bottom:15px;
+
+}
+
+.feature-card p{
+
+    color:#555;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+/* =====================================================
+   Statistics Section
+===================================================== */
+
+.statistics{
+
+    padding:90px 8%;
+
+    background:#f8fbff;
+
+    text-align:center;
+
+}
+
+.statistics h2{
+
+    font-size:42px;
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+
+}
+
+.stats-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.stat-box{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.stat-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 35px rgba(37,99,235,.15);
+
+}
+
+.stat-box h1{
+
+    color:#2563eb;
+
+    font-size:45px;
+
+    margin-bottom:10px;
+
+}
+
+.stat-box p{
+
+    color:#555;
+
+    font-size:18px;
+
+}
+
+/* =====================================================
+   Upload Workspace
+===================================================== */
+
+.upload-section{
+
+    padding:90px 8%;
+
+    background:#f5f8fc;
+
+}
+
+.upload-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.upload-title h1{
+
+    font-size:42px;
+
+    color:#1e3a8a;
+
+    margin-bottom:15px;
+
+}
+
+.upload-title p{
+
+    color:#555;
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+/* =====================================================
+   Upload Box
+===================================================== */
+
+.upload-box{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:22px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    margin-bottom:40px;
+
+}
+
+.upload-box h2{
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+.upload-area{
+
+    border:3px dashed #2563eb;
+
+    border-radius:18px;
+
+    padding:50px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    background:#f8fbff;
+
+}
+
+.upload-area:hover{
+
+    background:#eef5ff;
+
+}
+
+.upload-btn{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:15px 35px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.upload-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.note{
+
+    margin-top:20px;
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+/* =====================================================
+   Uploaded File Card
+===================================================== */
+
+.file-info{
+
+    margin-top:30px;
+
+    background:#eef5ff;
+
+    border-left:6px solid #2563eb;
+
+    border-radius:12px;
+
+    padding:25px;
+
+}
+
+.file-info h3{
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+.file-info p{
+
+    margin:8px 0;
+
+    color:#444;
+
+    line-height:1.6;
+
+}
+
+.file-name{
+
+    font-weight:bold;
+
+    color:#1e3a8a;
+
+}
+
+.success{
+
+    color:#16a34a;
+
+    font-weight:bold;
+
+}
+
+.error{
+
+    color:#dc2626;
+
+    font-weight:bold;
+
+}
+/* =====================================================
+   AI Result Cards
+===================================================== */
+
+.result-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    margin-top:35px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.result-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 35px rgba(37,99,235,.12);
+
+}
+
+.result-card h2{
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+
+    font-size:28px;
+
+}
+
+.result-card h3{
+
+    color:#2563eb;
+
+    margin:18px 0 10px;
+
+}
+
+.result-card p{
+
+    color:#444;
+
+    line-height:1.9;
+
+    font-size:16px;
+
+}
+
+.result-card pre{
+
+    white-space:pre-wrap;
+
+    word-wrap:break-word;
+
+    font-family:inherit;
+
+    line-height:1.8;
+
+    color:#333;
+
+}
+
+/* =====================================================
+   AI Action Buttons
+===================================================== */
+
+.action-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-top:35px;
+
+}
+
+.action-buttons button{
+
+    padding:14px 28px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.action-buttons button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+/* =====================================================
+   Chat Section
+===================================================== */
+
+.chat-container{
+
+    margin-top:40px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.chat-container h2{
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+
+}
+
+.chat-container textarea{
+
+    width:100%;
+
+    min-height:140px;
+
+    padding:15px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:12px;
+
+    resize:vertical;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+.chat-container textarea:focus{
+
+    border-color:#2563eb;
+
+}
+
+.chat-container button{
+
+    margin-top:20px;
+
+    padding:14px 30px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.chat-container button:hover{
+
+    background:#1d4ed8;
+
+}
+
+.chat-answer{
+
+    margin-top:30px;
+
+    background:#eef5ff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    border-left:6px solid #2563eb;
+
+}
+
+.chat-answer h3{
+
+    color:#2563eb;
+
+    margin-bottom:12px;
+
+}
+
+.chat-answer p{
+
+    color:#444;
+
+    line-height:1.8;
+
+}
+
+/* =====================================================
+   Loading Spinner
+===================================================== */
+
+.loading{
+
+    text-align:center;
+
+    padding:30px;
+
+    color:#2563eb;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+/* =====================================================
+   Download Buttons
+===================================================== */
+
+.download-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 28px;
+
+    background:#16a34a;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.download-btn:hover{
+
+    background:#15803d;
+
+}
+
+.secondary-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 28px;
+
+    background:#475569;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.secondary-btn:hover{
+
+    background:#334155;
+
+}
+/* =====================================================
+   Footer
+===================================================== */
+
+footer{
+
+    background:#0f172a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+}
+
+footer h2{
+
+    font-size:32px;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    color:#cbd5e1;
+
+    line-height:1.8;
+
+    margin:8px 0;
+
+}
+
+/* =====================================================
+   Utility Classes
+===================================================== */
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.mt-20{
+
+    margin-top:20px;
+
+}
+
+.mt-30{
+
+    margin-top:30px;
+
+}
+
+.mt-40{
+
+    margin-top:40px;
+
+}
+
+.mb-20{
+
+    margin-bottom:20px;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+/* =====================================================
+   Scrollbar
+===================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1f5f9;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* =====================================================
+   Smooth Animations
+===================================================== */
+
+button{
+
+    transition:all .3s ease;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.card,
+.feature-card,
+.stat-box,
+.result-card{
+
+    transition:all .35s ease;
+
+}
+
+.card:hover,
+.feature-card:hover,
+.stat-box:hover,
+.result-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* =====================================================
+   Responsive Design
+===================================================== */
+
+@media(max-width:992px){
+
+    nav{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .hero{
+
+        padding:70px 8%;
+
+    }
+
+    .hero h1{
+
+        font-size:50px;
+
+    }
+
+    .hero h2{
+
+        font-size:24px;
+
+    }
+
+    .hero p{
+
+        font-size:18px;
+
+    }
+
+    .feature-container{
+
+        grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+    .hero h2{
+
+        font-size:22px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .primary-btn{
+
+        width:250px;
+
+    }
+
+    .features{
+
+        padding:60px 20px;
+
+    }
+
+    .statistics{
+
+        padding:60px 20px;
+
+    }
+
+    .upload-section{
+
+        padding:60px 20px;
+
+    }
+
+    .upload-box{
+
+        padding:25px;
+
+    }
+
+    .stats-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .feature-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .action-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .action-buttons button{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    nav{
+
+        padding:15px;
+
+    }
+
+    .hero{
+
+        min-height:auto;
+
+        padding:60px 20px;
+
+    }
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .hero h2{
+
+        font-size:20px;
+
+    }
+
+    .hero p{
+
+        font-size:15px;
+
+    }
+
+    footer h2{
+
+        font-size:26px;
+
+    }
+
+}
