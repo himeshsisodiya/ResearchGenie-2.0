@@ -1,7 +1,7 @@
 const { GoogleGenAI } = require("@google/genai");
 const PptxGenJS = require("pptxgenjs");
 const path = require("path");
-
+const fs = require("fs");
 // ==========================================
 // Gemini AI Configuration
 // ==========================================
@@ -16,7 +16,7 @@ const ai = new GoogleGenAI({
 
 const BASE_URL =
   process.env.BASE_URL ||
-  "https://researchgenie-production.up.railway.app";
+  "https://researchgenie-2-0.onrender.com";
 
 // ==========================================
 // Helper Function
@@ -645,7 +645,9 @@ ${text}
     pptx.subject = "Research Paper Presentation";
     pptx.title = "Research Presentation";
 
-    const slides = presentationText.split("Slide ");
+    const slides = presentationText
+  .split(/Slide\s+\d+/i)
+  .filter(Boolean);
 
     slides.forEach((slideData) => {
 
@@ -712,45 +714,48 @@ ${text}
     });
 
     // ==========================================
-    // Save Presentation
-    // ==========================================
+// Save Presentation
+// ==========================================
 
-    const filename = `presentation_${Date.now()}.pptx`;
+const presentationDir = path.join(__dirname, "..", "presentations");
 
-    const filepath = path.join(
-      __dirname,
-      "..",
-      "presentations",
-      filename
-    );
+// Create presentations folder if it doesn't exist
+if (!fs.existsSync(presentationDir)) {
+  fs.mkdirSync(presentationDir, { recursive: true });
+}
 
-    await pptx.writeFile({
-      fileName: filepath,
-    });
+const filename = `presentation_${Date.now()}.pptx`;
 
-    res.json({
+const filepath = path.join(presentationDir, filename);
 
-      success: true,
+console.log("Saving PPT at:");
+console.log(filepath);
 
-      downloadLink: `${BASE_URL}/presentations/${filename}`,
+await pptx.writeFile({
+  fileName: filepath,
+});
 
-    });
+console.log("Saving PPT at:");
+console.log(filepath);
 
-  }
+console.log("Saved!");
+console.log("Exists:", fs.existsSync(filepath));
 
-  catch (error) {
+res.json({
+  success: true,
+  downloadLink: `${BASE_URL}/presentations/${filename}`,
+});
 
-    console.error("Presentation Error:", error);
+} catch (error) {
 
-    res.status(500).json({
+  console.error("Presentation Error:", error);
 
-      success: false,
+  res.status(500).json({
+    success: false,
+    message: error.message,
+  });
 
-      message: error.message,
-
-    });
-
-  }
+}
 
 }
 // ==========================================

@@ -17,7 +17,7 @@ const ai = new GoogleGenAI({
 
 const BASE_URL =
   process.env.BASE_URL ||
-  "https://researchgenie-production.up.railway.app";
+  "https://researchgenie-2-0.onrender.com";
 
 // ==========================================
 // Generate Presentation
@@ -178,6 +178,16 @@ ${text}
     await pptx.writeFile({
       fileName: filepath,
     });
+    console.log("Saved at:", filepath);
+
+console.log("Exists:", fs.existsSync(filepath));
+
+if (!fs.existsSync(filepath)) {
+  return res.status(500).json({
+    success: false,
+    message: "PPT file was not created.",
+  });
+}
 
     console.log("Presentation Saved:", filepath);
 

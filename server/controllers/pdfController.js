@@ -8,7 +8,7 @@ const path = require("path");
 
 const BASE_URL =
   process.env.BASE_URL ||
-  "https://researchgenie-production.up.railway.app";
+  "https://researchgenie-2-0.onrender.com";
 
 // ==========================================
 // Generate PDF
@@ -120,6 +120,12 @@ async function generatePDF(req, res) {
     // ==========================================
 
     stream.on("finish", () => {
+
+
+  console.log("========== PDF ==========");
+  console.log("Saved at:", filepath);
+  console.log("Exists:", fs.existsSync(filepath));
+  console.log("=========================");
 
       res.json({
 

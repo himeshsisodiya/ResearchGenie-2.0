@@ -636,7 +636,7 @@ function UploadBox() {
       setLoading(true);
 
       const response = await api.post(
-        "/ai/presentation",
+        "/ppt/generate",
         {
           text: fullText,
         }
@@ -695,7 +695,7 @@ function UploadBox() {
       setLoading(true);
 
       const response = await api.post(
-        "pdf/generate",
+        "/pdf/generate",
         {
           title,
           content,
