@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import axios from "axios";
+import api from "../api";
 
 function Login() {
   const navigate = useNavigate();
@@ -24,10 +24,10 @@ function Login() {
     }
 
     try {
-      const res = await axios.post(
-        "http://localhost:5000/auth/login",
-        form
-      );
+      const res = await api.post(
+  "/auth/login",
+  form
+);
 
       // Save JWT token
       localStorage.setItem("token", res.data.token);

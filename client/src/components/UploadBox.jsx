@@ -1,4 +1,4 @@
-import axios from "axios";
+import api from "../api";
 import { useRef, useState } from "react";
 import API_URL from "../config/api";
 
@@ -84,9 +84,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/upload`,
-        formData,
+      const response = await api.post(
+        "/upload",formData,
         {
           headers: {
             "Content-Type": "multipart/form-data",
@@ -158,9 +157,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/upload`,
-        formData,
+      const response = await api.post(
+        "/upload",formData,
         {
           headers: {
             "Content-Type": "multipart/form-data",
@@ -222,8 +220,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/summary`,
+      const response = await api.post(
+        "/ai/summary",
         {
           text: fullText,
         }
@@ -272,8 +270,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/extract`,
+      const response = await api.post(
+        "/ai/extract",
         {
           text: fullText,
         }
@@ -322,8 +320,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/notes`,
+      const response = await api.post(
+        "/ai/notes",
         {
           text: fullText,
         }
@@ -372,8 +370,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/citation`,
+      const response = await api.post(
+        "/ai/citation",
         {
           text: fullText,
         }
@@ -422,8 +420,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/literature-review`,
+      const response = await api.post(
+       "/ai/literature-review",
         {
           text: fullText,
         }
@@ -472,8 +470,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/research-gap`,
+      const response = await api.post(
+        "/ai/research-gap",
         {
           text: fullText,
         }
@@ -529,8 +527,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/chat`,
+      const response = await api.post(
+        "/ai/chat",
         {
           text: fullText,
           question,
@@ -586,8 +584,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/compare`,
+      const response = await api.post(
+        "/ai/compare",
         {
           paper1: paper1Text,
           paper2: paper2Text,
@@ -637,8 +635,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/ai/presentation`,
+      const response = await api.post(
+        "/ai/presentation",
         {
           text: fullText,
         }
@@ -696,8 +694,8 @@ function UploadBox() {
 
       setLoading(true);
 
-      const response = await axios.post(
-        `${API_URL}/pdf/generate`,
+      const response = await api.post(
+        "pdf/generate",
         {
           title,
           content,
