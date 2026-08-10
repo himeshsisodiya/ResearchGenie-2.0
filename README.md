@@ -258,7 +258,7 @@ Add screenshots here:
 
 **Himesh Sisodiya**
 
-B.Tech Student | Full Stack Developer | AI Enthusiast
+B.Tech Student | AI Enthusiast
 
 GitHub: https://github.com/YOUR_USERNAME
 
