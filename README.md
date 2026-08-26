@@ -260,9 +260,9 @@ Add screenshots here:
 
 B.Tech Student | AI Enthusiast
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/himeshsisodiya
 
-LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
+LinkedIn: https://www.linkedin.com/in/himesh-sisodiya-b101832a4
 
 ---
 
